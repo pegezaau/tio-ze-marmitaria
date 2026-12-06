@@ -27,7 +27,7 @@ h1 em,h2 em{font-style:italic;font-weight:500;color:var(--gold)}
 .btn .wa-ic{width:20px;height:20px;flex:none}
 .btn:disabled{opacity:.55;cursor:not-allowed;transform:none}
 .micro{font-size:13px;color:var(--mut);margin-top:12px}
-.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 .pill{font-size:13px;font-weight:700;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 16px}
 /* header */
 header{position:sticky;top:0;z-index:50;background:var(--ink);border-bottom:1px solid rgba(232,192,122,.35)}
@@ -41,130 +41,100 @@ nav{display:flex;gap:26px;font-weight:600;font-size:14px;color:#f3e2c8}
 nav a:hover{color:var(--gold-l)}
 .hd .btn{padding:12px 22px;font-size:14px}
 /* hero */
-.hero{padding:72px 0 64px;background:linear-gradient(180deg,var(--cream) 0%,var(--ivory) 100%)}
-.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
-.hero h1{font-size:clamp(38px,4.6vw,58px);margin:18px 0 10px}
-.hero .sub{font-size:20px;font-weight:800;color:var(--ink);line-height:1.35}
-.hero p.lead{font-size:17px;color:var(--mut);margin-top:14px;max-width:560px}
-.hero .cta-row{margin-top:30px}
-.brand-tile{background:var(--ink);border:1px solid rgba(232,192,122,.4);border-radius:24px;padding:30px 28px;box-shadow:0 24px 60px rgba(71,23,8,.22)}
-.brand-tile .mono-big{width:120px;height:120px;border-radius:50%;background:var(--gold);color:#2a1c08;font-family:'Fraunces',serif;font-weight:700;font-size:52px;display:flex;align-items:center;justify-content:center;margin:0 auto}
-.brand-tile .tag{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-l);font-weight:800;margin-top:20px;text-align:center}
-.brand-tile p{font-size:15px;color:#e8d9c2;margin-top:10px;text-align:center}
-.brand-tile .who{margin-top:18px;padding-top:16px;border-top:1px solid rgba(232,192,122,.3);font-size:14px;color:#e8d9c2;text-align:center}
-.brand-tile .who b{color:#fbf6ee}
+.hero{padding:40px 0 36px;background:linear-gradient(180deg,var(--cream) 0%,var(--ivory) 100%)}
+.hero h1{font-size:clamp(32px,4vw,46px);margin:14px 0 8px;max-width:720px}
+.hero .sub{font-size:18px;font-weight:800;color:var(--ink);line-height:1.35;max-width:720px}
+.hero .cta-row{margin-top:22px}
 /* sections */
-section{padding:76px 0}
-.sec-head{max-width:680px;margin-bottom:44px}
-.sec-head h2{font-size:clamp(30px,3.4vw,42px);margin-top:12px}
-.sec-head p{color:var(--mut);margin-top:12px;font-size:17px}
-/* dor */
-.dor{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{background:var(--ivory);border:1px solid var(--line);border-radius:20px;padding:28px}
-.card .n{font-family:'Fraunces',serif;font-size:15px;color:var(--gold);font-weight:700}
-.card h3{font-size:21px;margin:10px 0 8px}
-.card p{font-size:15px;color:var(--mut)}
+section{padding:40px 0}
+.sec-head{max-width:680px;margin-bottom:24px}
+.sec-head h2{font-size:clamp(26px,3vw,36px);margin-top:10px}
+.sec-head p{color:var(--mut);margin-top:8px;font-size:16px}
 /* cardapio */
-.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.menu-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px 26px;display:flex;flex-direction:column;box-shadow:0 10px 30px rgba(71,23,8,.06)}
-.menu-card .size{width:72px;height:72px;border-radius:50%;background:var(--ink);color:var(--gold-l);font-family:'Fraunces',serif;font-weight:700;font-size:34px;display:flex;align-items:center;justify-content:center}
-.menu-card h3{font-size:24px;margin:18px 0 6px}
-.menu-card .desc{font-size:15px;color:var(--mut);flex:1}
-.menu-card .price{font-family:'Fraunces',serif;font-size:30px;font-weight:700;color:var(--ink);margin:16px 0 4px}
-.menu-card .price small{font-size:14px;font-family:'Manrope',sans-serif;font-weight:600;color:var(--mut)}
-.stepper{display:flex;align-items:center;gap:14px;margin-top:18px}
-.stepper button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--ivory);font-size:22px;font-weight:800;color:var(--ink);cursor:pointer;line-height:1}
+.cardapio{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.menu-cat{font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:800;color:var(--gold);margin-bottom:2px}
+.menu-list{border-top:1px solid var(--line)}
+.menu-row{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--line)}
+.menu-row img{width:72px;height:72px;object-fit:cover;border-radius:14px;flex:none}
+.menu-row .m-info{flex:1;min-width:0}
+.menu-row h3{font-size:19px}
+.menu-row .m-desc{font-size:14px;color:var(--mut);line-height:1.45;margin-top:2px}
+.menu-row .m-right{text-align:right;flex:none}
+.menu-row .m-price{font-family:'Fraunces',serif;font-size:22px;font-weight:700;white-space:nowrap}
+.stepper{display:flex;align-items:center;gap:10px;margin-top:8px;justify-content:flex-end}
+.stepper button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--ivory);font-size:19px;font-weight:800;color:var(--ink);cursor:pointer;line-height:1}
 .stepper button:hover{background:var(--cream)}
-.stepper .qty{font-size:20px;font-weight:800;min-width:28px;text-align:center}
-.stepper .add-note{font-size:13px;color:var(--mut);font-weight:700}
+.stepper .qty{font-size:18px;font-weight:800;min-width:24px;text-align:center}
+.menu-note{font-size:13px;color:var(--mut);margin-top:12px}
 /* pedido / carrinho */
 .pedido{background:var(--ink);color:#f3e2c8}
 .pedido h2{color:#fff}
 .pedido h2 em{color:var(--gold-l)}
 .pedido .sec-head p{color:#d8c6ae}
-.cart-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
-.cart-panel{background:#fff;border-radius:22px;padding:30px;color:var(--ink)}
+.cart-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+.cart-panel{background:#fff;border-radius:22px;padding:22px;color:var(--ink)}
 .cart-panel h3{font-size:22px;margin-bottom:4px}
-.cart-panel>p{font-size:14px;color:var(--mut);margin-bottom:18px}
-.cart-line{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.cart-panel>p{font-size:14px;color:var(--mut);margin-bottom:14px}
+.cart-line{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
 .cart-line .cl-name{font-weight:700}
 .cart-line .cl-qty{color:var(--mut);font-size:14px}
 .cart-line .cl-total{font-weight:800;white-space:nowrap}
-.cart-empty{padding:22px 0;color:var(--mut);font-size:15px;text-align:center}
-.cart-sum{padding:14px 0 4px;font-size:15px}
-.cart-sum div{display:flex;justify-content:space-between;padding:5px 0}
-.cart-sum .total{border-top:1px solid var(--line);margin-top:8px;padding-top:12px;font-size:19px;font-weight:800}
-.cart-sum .total span:last-child{font-family:'Fraunces',serif;font-size:24px}
-.cart-panel label{display:block;font-size:13px;font-weight:700;color:var(--ink);margin:14px 0 6px}
-.cart-panel input{width:100%;border:1px solid var(--line);border-radius:12px;padding:13px 14px;font:inherit;font-size:15px;background:var(--ivory);color:var(--ink)}
-.cart-panel .btn{width:100%;justify-content:center;margin-top:20px}
-.cart-panel .pix-note{font-size:13px;color:var(--mut);text-align:center;margin-top:12px}
-.cart-panel .clear-btn{background:none;border:0;color:var(--mut);font:inherit;font-size:13px;font-weight:700;cursor:pointer;text-decoration:underline;margin-top:14px;display:block;text-align:center;width:100%}
-  .pay-opt{display:flex;gap:18px;flex-wrap:wrap;padding:4px 0 2px}
-  .pay-opt label{display:inline-flex;align-items:center;gap:6px;margin:0;font-weight:600;font-size:15px}
-  .pay-opt input{width:auto;padding:0}
-  .cart-panel label .opt{font-weight:400;color:var(--mut)}
-  .cart-panel textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:13px 14px;font:inherit;font-size:15px;background:var(--ivory);color:var(--ink);resize:vertical}
-.pedido-info .pi-item{padding:18px 0;border-bottom:1px solid rgba(232,192,122,.25)}
+.cart-empty{padding:18px 0;color:var(--mut);font-size:15px;text-align:center}
+.cart-sum{padding:12px 0 4px;font-size:15px}
+.cart-sum div{display:flex;justify-content:space-between;padding:4px 0}
+.cart-sum .total{border-top:1px solid var(--line);margin-top:6px;padding-top:10px;font-size:18px;font-weight:800}
+.cart-sum .total span:last-child{font-family:'Fraunces',serif;font-size:22px}
+.cart-panel label{display:block;font-size:13px;font-weight:700;color:var(--ink);margin:12px 0 6px}
+.cart-panel input{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font:inherit;font-size:15px;background:var(--ivory);color:var(--ink)}
+.cart-panel .btn{width:100%;justify-content:center;margin-top:16px}
+.cart-panel .pix-note{font-size:13px;color:var(--mut);text-align:center;margin-top:10px}
+.cart-panel .clear-btn{background:none;border:0;color:var(--mut);font:inherit;font-size:13px;font-weight:700;cursor:pointer;text-decoration:underline;margin-top:12px;display:block;text-align:center;width:100%}
+.pay-opt{display:flex;gap:18px;flex-wrap:wrap;padding:4px 0 2px}
+.pay-opt label{display:inline-flex;align-items:center;gap:6px;margin:0;font-weight:600;font-size:15px}
+.pay-opt input{width:auto;padding:0}
+.cart-panel label .opt{font-weight:400;color:var(--mut)}
+.cart-panel textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font:inherit;font-size:15px;background:var(--ivory);color:var(--ink);resize:vertical}
+.pedido-info .pi-item{padding:12px 0;border-bottom:1px solid rgba(232,192,122,.25)}
 .pedido-info .pi-item b{display:block;color:var(--gold-l);font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px}
 .pedido-info .pi-item span{font-size:17px;color:#f3e2c8}
-/* sobre / como funciona */
-.sobre-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
-.sobre .mono-arch{border-radius:999px 999px 24px 24px;background:var(--ink);border:6px solid #fff;box-shadow:0 24px 60px rgba(71,23,8,.16);max-width:440px;margin:0 auto;padding:64px 20px;text-align:center}
-.sobre .mono-arch .mono-big{width:150px;height:150px;border-radius:50%;background:var(--gold);color:#2a1c08;font-family:'Fraunces',serif;font-weight:700;font-size:64px;display:flex;align-items:center;justify-content:center;margin:0 auto 22px}
-.sobre .mono-arch p{color:#e8d9c2;font-size:15px}
-.sobre h2{font-size:clamp(30px,3.4vw,42px);margin:12px 0 16px}
-.sobre p{color:var(--mut);font-size:16px;margin-bottom:14px}
-.sobre p b{color:var(--ink)}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:st;margin-top:26px}
-.step{position:relative;padding-top:56px}
-.step::before{counter-increment:st;content:"0" counter(st);position:absolute;top:0;left:0;font-family:'Fraunces',serif;font-size:40px;color:var(--gold);font-weight:600}
-.step h3{font-size:19px;margin-bottom:8px}
-.step p{font-size:15px;color:var(--mut)}
-/* diferenciais */
-.diff{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.diff-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
-.diff-item{padding:26px 22px;border:1px solid var(--line);border-radius:20px;background:var(--ivory)}
-.diff-item .ic{width:46px;height:46px;border-radius:12px;background:var(--ink);color:var(--gold-l);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
-.diff-item .ic svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.diff-item h3{font-size:19px;margin-bottom:8px}
-.diff-item p{font-size:14px;color:var(--mut)}
+/* como funciona */
+.como{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.como h2{font-size:clamp(24px,2.8vw,32px);margin:10px 0 20px}
+.como-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.como-item h3{font-size:17px;margin-bottom:4px}
+.como-item h3 span{color:var(--gold);font-family:'Fraunces',serif;margin-right:8px}
+.como-item p{font-size:14px;color:var(--mut);line-height:1.5}
 /* faq */
-.faq{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.faq{background:var(--ivory)}
 .faq-list{max-width:780px}
-.faq-item{border:1px solid var(--line);border-radius:16px;background:var(--ivory);margin-bottom:12px;overflow:hidden}
-.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;background:none;border:0;cursor:pointer;padding:20px 22px;font:inherit;font-size:17px;font-weight:700;color:var(--ink);text-align:left}
-.faq-q .plus{font-family:'Fraunces',serif;font-size:26px;color:var(--gold);line-height:1;flex:none;transition:.25s}
+.faq-item{border:1px solid var(--line);border-radius:16px;background:#fff;margin-bottom:10px;overflow:hidden}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;background:none;border:0;cursor:pointer;padding:15px 18px;font:inherit;font-size:16px;font-weight:700;color:var(--ink);text-align:left}
+.faq-q .plus{font-family:'Fraunces',serif;font-size:24px;color:var(--gold);line-height:1;flex:none;transition:.25s}
 .faq-item.open .faq-q .plus{transform:rotate(45deg)}
 .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
-.faq-a p{padding:0 22px 20px;font-size:15px;color:var(--mut)}
+.faq-a p{padding:0 18px 15px;font-size:15px;color:var(--mut)}
 /* contato */
 .contato{background:var(--ink);color:#f3e2c8}
 .contato h2{color:#fff}
 .contato h2 em{color:var(--gold-l)}
-.contato-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
-.c-item{padding:18px 0;border-bottom:1px solid rgba(232,192,122,.25)}
+.contato-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.c-item{padding:12px 0;border-bottom:1px solid rgba(232,192,122,.25)}
 .c-item b{display:block;color:var(--gold-l);font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px}
 .c-item span{font-size:17px;color:#f3e2c8}
 .c-item a{color:#f3e2c8}
 .c-item a:hover{color:var(--gold-l)}
-form{background:#fff;border-radius:22px;padding:30px;color:var(--ink)}
+form{background:#fff;border-radius:22px;padding:22px;color:var(--ink)}
 form h3{font-size:22px;margin-bottom:6px}
-form p{font-size:14px;color:var(--mut);margin-bottom:20px}
-form label{display:block;font-size:13px;font-weight:700;color:var(--ink);margin:14px 0 6px}
-input,select,textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:13px 14px;font:inherit;font-size:15px;background:var(--ivory);color:var(--ink)}
+form p{font-size:14px;color:var(--mut);margin-bottom:16px}
+form label{display:block;font-size:13px;font-weight:700;color:var(--ink);margin:12px 0 6px}
+input,select,textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font:inherit;font-size:15px;background:var(--ivory);color:var(--ink)}
 textarea{min-height:96px;resize:vertical}
-form .btn{width:100%;justify-content:center;margin-top:20px}
-/* cta final */
-.cta-final{text-align:center;padding:84px 0}
-.cta-final h2{font-size:clamp(32px,3.8vw,46px);max-width:720px;margin:14px auto 12px}
-.cta-final p{color:var(--mut);max-width:560px;margin:0 auto 28px;font-size:17px}
+form .btn{width:100%;justify-content:center;margin-top:16px}
 /* footer */
-footer{background:var(--ink-d);color:#b7a58e;padding:44px 0 28px;font-size:14px}
+footer{background:var(--ink-d);color:#b7a58e;padding:28px 0 20px;font-size:14px}
 .ft-grid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 footer b{color:#f3e2c8;font-family:'Fraunces',serif;font-size:18px}
-.ft-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:28px;padding-top:20px;text-align:center;font-size:13px}
+.ft-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:20px;padding-top:14px;text-align:center;font-size:13px}
 /* wa float */
 .wa-float{position:fixed;right:20px;bottom:20px;width:60px;height:60px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(0,0,0,.28);z-index:60}
 .wa-float svg{width:32px;height:32px;fill:#fff}
@@ -173,14 +143,16 @@ footer b{color:#f3e2c8;font-family:'Fraunces',serif;font-size:18px}
 nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--ink);flex-direction:column;padding:18px 24px;gap:16px;border-bottom:1px solid rgba(232,192,122,.35)}
 nav.open{display:flex}
 .menu-btn{display:block}
-.hero-grid,.sobre-grid,.contato-grid,.cart-grid{grid-template-columns:1fr;gap:40px}
-.cards,.menu-grid,.diff-grid,.steps{grid-template-columns:1fr 1fr}
-section{padding:56px 0}
-.hero{padding:52px 0 48px}
+.contato-grid,.cart-grid{grid-template-columns:1fr;gap:32px}
+.como-grid{grid-template-columns:1fr;gap:14px}
+section{padding:32px 0}
+.hero{padding:32px 0 28px}
 }
 @media(max-width:560px){
-.cards,.menu-grid,.diff-grid,.steps{grid-template-columns:1fr}
 .hd .btn{display:none}
+.menu-row img{width:64px;height:64px}
+.menu-row h3{font-size:17px}
+.menu-row .m-price{font-size:20px}
 }
 </style>
 </head>
@@ -205,53 +177,18 @@ section{padding:56px 0}
 
 <main id="topo">
 <section class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <span class="eyebrow">Marmitaria em Andradina/SP</span>
-      <h1>Marmita caseira, <em>pronta</em> para a sua fome.</h1>
-      <p class="sub">Marmita P, M ou G, com pedido direto no WhatsApp e pagamento por Pix.</p>
-      <p class="lead">O Tio Zé Marmitaria serve marmitas em Andradina/SP. Você escolhe o tamanho, monta o pedido no cardápio e envia tudo pronto no WhatsApp, com o total e a entrega já calculados.</p>
-      <div class="cta-row">
-        <a class="btn" href="#cardapio">Montar meu pedido</a>
-        <p class="micro">Pedido direto no WhatsApp. Pagamento por Pix.</p>
-      </div>
-      <div class="pills">
-        <span class="pill">Entrega R$ 7,00</span>
-        <span class="pill">Pagamento por Pix</span>
-        <span class="pill">Pedido no WhatsApp</span>
-      </div>
-    </div>
-    <div class="brand-tile">
-      <div class="mono-big">TZ</div>
-      <div class="tag">Marmitaria em Andradina/SP</div>
-      <p>Marmita P R$ 20,00, M R$ 25,00 e G R$ 30,00. Escolha o tamanho e peça no WhatsApp.</p>
-      <div class="who"><b>Tio Zé Marmitaria</b><br>Marmitas em Andradina/SP.</div>
-    </div>
-  </div>
-</section>
-
-<section class="dor" id="dor">
   <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Para quem está com fome</span>
-      <h2>Bateu a fome e o tempo é <em>curto?</em></h2>
+    <span class="eyebrow">Marmitaria em Andradina/SP</span>
+    <h1>Marmita caseira, <em>pronta</em> para a sua fome.</h1>
+    <p class="sub">Marmita P, M ou G, com pedido direto no WhatsApp e pagamento por Pix.</p>
+    <div class="cta-row">
+      <a class="btn" href="#cardapio">Montar meu pedido</a>
+      <p class="micro">Pedido direto no WhatsApp. Pagamento por Pix.</p>
     </div>
-    <div class="cards">
-      <div class="card">
-        <span class="n">01</span>
-        <h3>Fome no meio do dia</h3>
-        <p>O almoço precisa estar resolvido sem você parar tudo para cozinhar.</p>
-      </div>
-      <div class="card">
-        <span class="n">02</span>
-        <h3>Sem tempo para preparar</h3>
-        <p>Entre um compromisso e outro, sobra pouco tempo para a cozinha.</p>
-      </div>
-      <div class="card">
-        <span class="n">03</span>
-        <h3>Pedir sem complicação</h3>
-        <p>Sem aplicativo e sem cadastro: você monta o pedido aqui e envia no WhatsApp.</p>
-      </div>
+    <div class="pills">
+      <span class="pill">Entrega R$ 7,00</span>
+      <span class="pill">Pagamento por Pix</span>
+      <span class="pill">Pedido no WhatsApp</span>
     </div>
   </div>
 </section>
@@ -263,44 +200,55 @@ section{padding:56px 0}
       <h2>Escolha o tamanho da sua <em>marmita.</em></h2>
       <p>Toque em mais ou menos para ajustar a quantidade. O pedido vai para o carrinho e o total já sai calculado.</p>
     </div>
-    <div class="menu-grid">
-      <div class="menu-card" data-item="P">
-        <div class="size">P</div>
-        <h3>Marmita P</h3>
-        <p class="desc">Marmita tamanho P, para uma refeição individual.</p>
-        <div class="price">R$ 20,00</div>
-        <div class="stepper">
-          <button type="button" data-act="minus" data-item="P" aria-label="Diminuir quantidade da Marmita P">−</button>
-          <span class="qty" id="qty-P">0</span>
-          <button type="button" data-act="plus" data-item="P" aria-label="Aumentar quantidade da Marmita P">+</button>
-          <span class="add-note">no pedido</span>
+    <p class="menu-cat">Marmitas</p>
+    <div class="menu-list">
+      <div class="menu-row" data-item="P">
+        <img src="foto-marmita-p.svg" alt="Foto ilustrativa da Marmita P">
+        <div class="m-info">
+          <h3>Marmita P</h3>
+          <p class="m-desc">Tamanho individual, para uma refeição leve.</p>
+        </div>
+        <div class="m-right">
+          <div class="m-price">R$ 20,00</div>
+          <div class="stepper">
+            <button type="button" data-act="minus" data-item="P" aria-label="Diminuir quantidade da Marmita P">−</button>
+            <span class="qty" id="qty-P">0</span>
+            <button type="button" data-act="plus" data-item="P" aria-label="Aumentar quantidade da Marmita P">+</button>
+          </div>
         </div>
       </div>
-      <div class="menu-card" data-item="M">
-        <div class="size">M</div>
-        <h3>Marmita M</h3>
-        <p class="desc">Marmita tamanho M, para quem tem mais fome.</p>
-        <div class="price">R$ 25,00</div>
-        <div class="stepper">
-          <button type="button" data-act="minus" data-item="M" aria-label="Diminuir quantidade da Marmita M">−</button>
-          <span class="qty" id="qty-M">0</span>
-          <button type="button" data-act="plus" data-item="M" aria-label="Aumentar quantidade da Marmita M">+</button>
-          <span class="add-note">no pedido</span>
+      <div class="menu-row" data-item="M">
+        <img src="foto-marmita-m.svg" alt="Foto ilustrativa da Marmita M">
+        <div class="m-info">
+          <h3>Marmita M</h3>
+          <p class="m-desc">Porção maior, para quem tem mais fome.</p>
+        </div>
+        <div class="m-right">
+          <div class="m-price">R$ 25,00</div>
+          <div class="stepper">
+            <button type="button" data-act="minus" data-item="M" aria-label="Diminuir quantidade da Marmita M">−</button>
+            <span class="qty" id="qty-M">0</span>
+            <button type="button" data-act="plus" data-item="M" aria-label="Aumentar quantidade da Marmita M">+</button>
+          </div>
         </div>
       </div>
-      <div class="menu-card" data-item="G">
-        <div class="size">G</div>
-        <h3>Marmita G</h3>
-        <p class="desc">Marmita tamanho G, a maior da casa.</p>
-        <div class="price">R$ 30,00</div>
-        <div class="stepper">
-          <button type="button" data-act="minus" data-item="G" aria-label="Diminuir quantidade da Marmita G">−</button>
-          <span class="qty" id="qty-G">0</span>
-          <button type="button" data-act="plus" data-item="G" aria-label="Aumentar quantidade da Marmita G">+</button>
-          <span class="add-note">no pedido</span>
+      <div class="menu-row" data-item="G">
+        <img src="foto-marmita-g.svg" alt="Foto ilustrativa da Marmita G">
+        <div class="m-info">
+          <h3>Marmita G</h3>
+          <p class="m-desc">A maior da casa, bem servida.</p>
+        </div>
+        <div class="m-right">
+          <div class="m-price">R$ 30,00</div>
+          <div class="stepper">
+            <button type="button" data-act="minus" data-item="G" aria-label="Diminuir quantidade da Marmita G">−</button>
+            <span class="qty" id="qty-G">0</span>
+            <button type="button" data-act="plus" data-item="G" aria-label="Aumentar quantidade da Marmita G">+</button>
+          </div>
         </div>
       </div>
     </div>
+    <p class="menu-note">Entrega R$ 7,00 por pedido, já somada no total. Fotos ilustrativas.</p>
   </div>
 </section>
 
@@ -331,7 +279,7 @@ section{padding:56px 0}
         </div>
         <label for="cObs">Observações <span class="opt">(opcional)</span></label>
         <textarea id="cObs" rows="3" placeholder="Ex.: tirar a cebola, ponto da carne..."></textarea>
-                       <button class="btn" id="orderBtn" type="button" disabled><svg class="wa-ic" viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8.9 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.2 1.2-4.4-.3-.4C5.4 18.6 5 17.3 5 15c0-6.1 4.9-11 11-11s11 4.9 11 11-4.9 11-11 11zm6.1-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.7-.4z"/></svg><span>Pedir no WhatsApp</span></button>
+        <button class="btn" id="orderBtn" type="button" disabled><svg class="wa-ic" viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8.9 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.2 1.2-4.4-.3-.4C5.4 18.6 5 17.3 5 15c0-6.1 4.9-11 11-11s11 4.9 11 11-4.9 11-11 11zm6.1-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.7-.4z"/></svg><span>Pedir no WhatsApp</span></button>
         <p class="pix-note">O Tio Zé confirma o pedido e passa os dados no WhatsApp.</p>
         <button class="clear-btn" id="clearBtn" type="button">Limpar pedido</button>
       </div>
@@ -346,60 +294,22 @@ section{padding:56px 0}
   </div>
 </section>
 
-<section class="sobre" id="sobre">
-  <div class="wrap sobre-grid">
-    <div class="mono-arch">
-      <div class="mono-big">TZ</div>
-      <p>Marmitaria em Andradina/SP.<br>Pedido direto no WhatsApp, pagamento por Pix.</p>
-    </div>
-    <div>
-      <span class="eyebrow">Como funciona</span>
-      <h2>Pedir é <em>simples.</em></h2>
-      <p>Você não precisa baixar aplicativo nem fazer cadastro. O pedido é montado aqui mesmo, nesta página, e chega pronto no WhatsApp do Tio Zé.</p>
-      <div class="steps">
-        <div class="step">
-          <h3>Escolha o tamanho</h3>
-          <p>Marmita P, M ou G, no preço do cardápio.</p>
-        </div>
-        <div class="step">
-          <h3>Monte o pedido</h3>
-          <p>Ajuste a quantidade de cada tamanho e confira o total com a entrega.</p>
-        </div>
-        <div class="step">
-          <h3>Envie no WhatsApp</h3>
-          <p>O pedido chega organizado no WhatsApp, com a forma de pagamento e as observações.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="diff">
+<section class="como" id="sobre">
   <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Por que pedir aqui</span>
-      <h2>Direto, sem <em>complicação.</em></h2>
-    </div>
-    <div class="diff-grid">
-      <div class="diff-item">
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
-        <h3>Pedido no WhatsApp</h3>
-        <p>O pedido chega pronto no WhatsApp do Tio Zé, com itens, quantidades e total.</p>
+    <span class="eyebrow">Como funciona</span>
+    <h2>Pedir é <em>simples.</em></h2>
+    <div class="como-grid">
+      <div class="como-item">
+        <h3><span>1</span>Escolha o tamanho</h3>
+        <p>Marmita P, M ou G, no preço do cardápio.</p>
       </div>
-      <div class="diff-item">
-        <div class="ic"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6 12h.01M18 12h.01"/></svg></div>
-        <h3>Pagamento por Pix</h3>
-        <p>Pagamento por Pix, com os dados passados no WhatsApp na confirmação.</p>
+      <div class="como-item">
+        <h3><span>2</span>Monte o pedido</h3>
+        <p>Ajuste a quantidade de cada tamanho e confira o total com a entrega.</p>
       </div>
-      <div class="diff-item">
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></div>
-        <h3>Entrega R$ 7,00</h3>
-        <p>Entrega de R$ 7,00, já somada no total do pedido.</p>
-      </div>
-      <div class="diff-item">
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></div>
-        <h3>Preço fechado</h3>
-        <p>Marmita P R$ 20,00, M R$ 25,00 e G R$ 30,00. Sem surpresa no total.</p>
+      <div class="como-item">
+        <h3><span>3</span>Envie no WhatsApp</h3>
+        <p>O pedido chega organizado no WhatsApp, com a forma de pagamento e as observações.</p>
       </div>
     </div>
   </div>
@@ -418,19 +328,11 @@ section{padding:56px 0}
       </div>
       <div class="faq-item">
         <button class="faq-q" type="button">Como pago o pedido?<span class="plus">+</span></button>
-        <div class="faq-a"><p>O pagamento é por Pix. Depois de enviar o pedido no WhatsApp, o Tio Zé confirma e passa os dados do Pix.</p></div>
+        <div class="faq-a"><p>Você escolhe na hora do pedido: Pix, Dinheiro ou Cartão. Depois de enviar, o Tio Zé confirma no WhatsApp.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q" type="button">Quanto custa a entrega?<span class="plus">+</span></button>
         <div class="faq-a"><p>A entrega custa R$ 7,00 e já aparece somada no total do pedido.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q" type="button">Quais são os tamanhos e os preços?<span class="plus">+</span></button>
-        <div class="faq-a"><p>Marmita P R$ 20,00, Marmita M R$ 25,00 e Marmita G R$ 30,00.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q" type="button">Posso pedir mais de uma marmita?<span class="plus">+</span></button>
-        <div class="faq-a"><p>Pode. Ajuste a quantidade de cada tamanho no cardápio e envie tudo em um só pedido no WhatsApp.</p></div>
       </div>
     </div>
   </div>
@@ -445,7 +347,7 @@ section{padding:56px 0}
         <div class="c-item"><b>WhatsApp</b><span><a href="https://wa.me/5518996079072" target="_blank" rel="noopener">(18) 99607-9072</a></span></div>
         <div class="c-item"><b>Instagram</b><span><a href="https://www.instagram.com/tio.ze.marmitaria" target="_blank" rel="noopener">@tio.ze.marmitaria</a></span></div>
         <div class="c-item"><b>Local</b><span>Andradina/SP</span></div>
-        <div class="c-item"><b>Pagamento</b><span>Pix</span></div>
+        <div class="c-item"><b>Pagamento</b><span>Pix, Dinheiro ou Cartão</span></div>
       </div>
     </div>
     <form id="waForm">
@@ -457,15 +359,6 @@ section{padding:56px 0}
       <textarea id="fMsg" placeholder="Ex.: quero saber o cardápio de hoje."></textarea>
       <button class="btn" type="submit"><svg class="wa-ic" viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8.9 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.2 1.2-4.4-.3-.4C5.4 18.6 5 17.3 5 15c0-6.1 4.9-11 11-11s11 4.9 11 11-4.9 11-11 11zm6.1-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.7-.4z"/></svg><span>Enviar no WhatsApp</span></button>
     </form>
-  </div>
-</section>
-
-<section class="cta-final">
-  <div class="wrap">
-    <span class="eyebrow">Marmitaria em Andradina/SP</span>
-    <h2>Bateu a fome? Monte o <em>pedido agora.</em></h2>
-    <p>Escolha o tamanho da marmita, confira o total com a entrega e envie no WhatsApp. Pagamento por Pix.</p>
-    <a class="btn gold" href="#cardapio">Montar meu pedido</a>
   </div>
 </section>
 </main>
